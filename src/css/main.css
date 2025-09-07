@@ -1,1 +1,46 @@
-/* Your CSS here. */
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.card {
+  background-color: #555;
+  color: white;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+
+h1 {
+  margin: 10px 0;
+}
+
+a {
+  color: #87cefa;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  margin: 10px 0;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.bio {
+  margin: 15px auto;
+  text-align: left;
+  max-width: 90%;
+  line-height: 1.5;
+}
